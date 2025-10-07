@@ -1,5 +1,7 @@
 import { useSelector } from "react-redux";
+
 import { selectFilteredContacts } from "../../Redux/ContactsSlice/contactsSlice";
+
 import css from "./ContactList.module.css";
 
 const ContactList = () => {
